@@ -4,15 +4,15 @@
 This mod gives you feeling of man from stone age. No more magically created planks from wood logs, the way to first crafting table is long and dangerous. In prehistoric ages, animals was not domesticated and same apply to this mod. There are no cows/sheeps/pigs/chickens, but their ancestors aurochs/mouflons/boars/fowls which are quit upset when you attack them or their friends.
 
 ## New blocks
-* Flint workbench - allow you craft primitive tools & another usefull things
+* Flint workbench - allow you craft primitive tools & another usefull things. To craft, right-click with flint knife.
 * Drying rack - usefull for drying grass
-* Tanning rack - used for tanning raw leather
+* Tanning rack - used for tanning raw hide. Right-click raw hide with flint knife multiple times, until leather is produced. Then right-click with empty hand to remove leather.
 * Stone chest - not big space, but still usefull
 * Tree stump - if you want planks, you must chop your logs first!
-* Aquaduct - allow you to transfer water near your crops
+* Aquaduct - allow you to transfer water near your crops. To activate watering around, right-click with empty hand (you should then see bubles if activated and has water)
 * Drought grass bed - not so soft than wool bed, but still you can sleep there
 * Feeder - if you want to grow your animals faster, you definitely need this.
-* Millstone - if you want mill your wheat to flour
+* Millstone - if you want mill your wheat to flour. Shift-right-click with empty hand to insert/remove items, right-click to activate mill (activate 4 times until item is milled)
 
 ## New items
 * Venison - drops from deers
