@@ -35,3 +35,11 @@ This mod gives you feeling of man from stone age. No more magically created plan
 * Auroch - ancestor of cows, all aurochs around attack you when you hit one of them
 * Fowl - ancestor of chickens, all fowls around attack you when you hit one of them
 * Mouflon - ancestor of sheeps, all mouflons around attack you when you hit one of them
+
+## Another useful things
+* You can make fire by dropping drought grass on ground and right-click with two sticks in your left and right hand.
+
+## Changes to vanilla
+* Crafting table - crafting table is changed after you manage to breed cows, sheeps, pigs and chickens.
+* Wooden tools - all wooden tool recipes are removed, you must craft bone tools instead
+* Torch - it is not possible to craft lit torch, instead you must first make fire and then right-click fire with unlit torch
