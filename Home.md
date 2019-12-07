@@ -1,3 +1,3 @@
 Welcome to the StoneAge wiki!
 
-Mod is currently in heavy development, please stay tuned!
+This mod gives you feeling of man from stone age. No more magically created planks from wood logs, the way to first crafting table is long and dangerous. In prehistoric ages, animals was not domesticated and same apply to this mod. There are no cows/sheeps/pigs/chickens, but their ancestors aurochs/mouflons/boars/fowls which are quit upset when you attack them or their friends.
