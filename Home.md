@@ -39,6 +39,7 @@ This mod gives you feeling of man from stone age. No more magically created plan
 
 ## Another useful things
 * You can make fire by dropping drought grass on ground and right-click with two sticks in your left and right hand.
+* Wild animals can be breed to domesticated (vanilla) after 3 generations. Generation of child is calculated as generation = min(parent1, parent2) + 1, so do not breed childs with parents, as their generation stay same)
 
 ## Changes to vanilla
 * Crafting table - crafting table is changed after you manage to breed cows, sheeps, pigs and chickens.
