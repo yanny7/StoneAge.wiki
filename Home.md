@@ -53,3 +53,4 @@ unlit torch
 * Leather - can be tanned on tanning rack
 * Sugar - milled from sugar cane
 * Campfire, Hay block, Bow, Arrow, Furnace, Lead, Leather armor, Stone tools - craftable on flint workbench
+* Logs cannot be crafted to planks
