@@ -42,4 +42,12 @@ This mod gives you feeling of man from stone age. No more magically created plan
 ## Changes to vanilla
 * Crafting table - crafting table is changed after you manage to breed cows, sheeps, pigs and chickens.
 * Wooden tools - all wooden tool recipes are removed, you must craft bone tools instead
-* Torch - it is not possible to craft lit torch, instead you must first make fire and then right-click fire with unlit torch
+* Torch - it is not possible to craft lit torch, instead you must first make fire and then right-click fire with 
+unlit torch
+* Bread - cooked in furnace from bread drough
+* Fences and fence gates - can be crafted same as in vanilla on flint workbench
+* Slabs and planks - put stone or log on tree stump and swing (left click) two times with hammer or axe
+* Bone meal - can be crushed on tree stump
+* Leather - can be tanned on tanning rack
+* Sugar - milled from sugar cane
+* Campfire, Hay block, Bow, Arrow, Furnace, Lead, Leather armor, Stone tools - craftable on flint workbench
