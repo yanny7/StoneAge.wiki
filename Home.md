@@ -3,6 +3,8 @@
 
 This mod gives you feeling of man from stone age. No more magically created planks from wood logs, the way to first crafting table is long and dangerous. In prehistoric ages, animals was not domesticated and same apply to this mod. There are no cows/sheeps/pigs/chickens, but their ancestors aurochs/mouflons/boars/fowls which are quit upset when you attack them or their friends.
 
+Playing with [JEI](https://github.com/mezz/JustEnoughItems) is recommended as new custom recipes in vanilla minecraft are not shown!
+
 ## New blocks
 * Flint workbench - allow you craft primitive tools & another usefull things. To craft, right-click with flint knife.
 * Drying rack - usefull for drying grass
