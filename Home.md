@@ -31,6 +31,7 @@ Playing with [JEI](https://github.com/mezz/JustEnoughItems) is recommended as ne
 * Flour - milling wheat produce flour
 * Bread drough - you must bake it in furnace before eating
 * Flint spear - attack your enemies from distance, does more damage than arrows!
+* Mammoth tusk - you can get a lot of bone meal from it
 
 ## New mobs
 * Deer - very fearful, but their antlers are your tools. Just catch them
@@ -38,6 +39,7 @@ Playing with [JEI](https://github.com/mezz/JustEnoughItems) is recommended as ne
 * Auroch - ancestor of cows, all aurochs around attack you when you hit one of them
 * Fowl - ancestor of chickens, all fowls around attack you when you hit one of them
 * Mouflon - ancestor of sheeps, all mouflons around attack you when you hit one of them
+* Mammoth - big boy with lot of hearts, also whole group can attack you when you hit one of them
 
 ## Another useful things
 * You can make fire by dropping drought grass on ground and right-click with two sticks in your left and right hand.
@@ -56,3 +58,7 @@ unlit torch
 * Sugar - milled from sugar cane
 * Campfire, Hay block, Bow, Arrow, Furnace, Lead, Leather armor, Stone tools - craftable on flint workbench
 * Logs cannot be crafted to planks
+
+## Integration
+- Just Enough Items (JEI)
+- The One Probe (TOP)
