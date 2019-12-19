@@ -32,6 +32,9 @@ Playing with [JEI](https://github.com/mezz/JustEnoughItems) is recommended as ne
 * Bread drough - you must bake it in furnace before eating
 * Flint spear - attack your enemies from distance, does more damage than arrows!
 * Mammoth tusk - you can get a lot of bone meal from it
+* Saber-tooth teeth - used for crafting
+* Rhino tusk -
+* Backpack - Additional storage, each provide 15 slots.
 
 ## New mobs
 * Deer - very fearful, but their antlers are your tools. Just catch them
@@ -40,6 +43,8 @@ Playing with [JEI](https://github.com/mezz/JustEnoughItems) is recommended as ne
 * Fowl - ancestor of chickens, all fowls around attack you when you hit one of them
 * Mouflon - ancestor of sheeps, all mouflons around attack you when you hit one of them
 * Mammoth - big boy with lot of hearts, also whole group can attack you when you hit one of them
+* Saber-tooth tiger - big cat, very aggressive so circumvent her by far
+* Rhino - Peaceful animal, but as others wild animals, also attack you all when you hit one of them
 
 ## Another useful things
 * You can make fire by dropping drought grass on ground and right-click with two sticks in your left and right hand.
@@ -58,6 +63,7 @@ unlit torch
 * Sugar - milled from sugar cane
 * Campfire, Hay block, Bow, Arrow, Furnace, Lead, Leather armor, Stone tools - craftable on flint workbench
 * Logs cannot be crafted to planks
+* All wooden items can be harvested only with axe
 
 ## Integration
 - Just Enough Items (JEI)
