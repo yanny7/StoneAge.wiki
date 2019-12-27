@@ -11,7 +11,7 @@ Playing with [JEI](https://github.com/mezz/JustEnoughItems) is recommended as ne
 * Tanning rack - used for tanning raw hide. Right-click raw hide with flint knife multiple times, until leather is produced. Then right-click with empty hand to remove leather.
 * Stone chest - not big space, but still usefull
 * Tree stump - if you want planks, you must chop your logs first!
-* Aquaduct - allow you to transfer water near your crops. To activate watering around, right-click with empty hand (you should then see bubles if activated and has water)
+* Aquaduct - allow you to transfer water near your crops. To activate watering around, right-click with empty hand (you should then see bubles if activated and has water). Activated aquaduct also apply randomly bonemeal effect on nearby crops and grass.
 * Drought grass bed - not so soft than wool bed, but still you can sleep there
 * Feeder - if you want to grow your animals faster, you definitely need this.
 * Millstone - if you want mill your wheat to flour. Shift-right-click with empty hand to insert/remove items, right-click to activate mill (activate 4 times until item is milled)
