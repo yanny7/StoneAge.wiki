@@ -3,8 +3,6 @@
 
 This mod gives you feeling of man from stone age. No more magically created planks from wood logs, the way to first crafting table is long and dangerous. In prehistoric ages, animals was not domesticated and same apply to this mod. There are no cows/sheeps/pigs/chickens, but their ancestors aurochs/mouflons/boars/fowls which are quit upset when you attack them or their friends.
 
-Playing with [JEI](https://github.com/mezz/JustEnoughItems) is recommended as new custom recipes in vanilla minecraft are not shown!
-
 ## New blocks
 * Flint workbench - allow you craft primitive tools & another usefull things. To craft, right-click with flint knife.
 * Drying rack - usefull for drying grass
@@ -18,9 +16,14 @@ Playing with [JEI](https://github.com/mezz/JustEnoughItems) is recommended as ne
 
 ## New items
 * Venison - drops from deers
-* Cooked venison - taste better than raw venison
 * Fat - drops from animals
-* Cooked fat - also very tasty with bread
+* Auroch meat - drops from aurochs
+* Boar meat - drops from boars
+* Fowl meat - drops from fowls
+* Mouflon meat - drops from mouflons
+* Mammoth meat - drops from mammoths
+* Woolly rhino meat - drops from woolly rhinos
+* Saber-tooth tiger meat - drops from saber-tooth tigers
 * Raw hide - unprocessed hide, not good for armor
 * Antler - drops from deers, your first tools are made from it
 * Unlit torch - you can made torch, but then you must lit it
@@ -35,6 +38,7 @@ Playing with [JEI](https://github.com/mezz/JustEnoughItems) is recommended as ne
 * Saber-tooth teeth - used for crafting
 * Rhino tusk -
 * Backpack - Additional storage, each provide 15 slots.
+* Stone tablet - Contains all informations about this mod
 
 ## New mobs
 * Deer - very fearful, but their antlers are your tools. Just catch them
@@ -44,7 +48,7 @@ Playing with [JEI](https://github.com/mezz/JustEnoughItems) is recommended as ne
 * Mouflon - ancestor of sheeps, all mouflons around attack you when you hit one of them
 * Mammoth - big boy with lot of hearts, also whole group can attack you when you hit one of them
 * Saber-tooth tiger - big cat, very aggressive so circumvent her by far
-* Rhino - Peaceful animal, but as others wild animals, also attack you all when you hit one of them
+* Woolly rhino - Peaceful animal, but as others wild animals, also attack you all when you hit one of them
 
 ## Another useful things
 * You can make fire by dropping drought grass on ground and right-click with two sticks in your left and right hand.
