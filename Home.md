@@ -50,6 +50,10 @@ This mod gives you feeling of man from stone age. No more magically created plan
 * Saber-tooth tiger - big cat, very aggressive so circumvent her by far
 * Woolly rhino - Peaceful animal, but as others wild animals, also attack you all when you hit one of them
 
+## New structures
+* Abandoned camp - abandoned camp with with tanning and drying racks, bed, flint workbench and chest with few left items
+* Burial place - small structure with few pillars in round with hidden treasure
+
 ## Another useful things
 * You can make fire by dropping drought grass on ground and right-click with two sticks in your left and right hand.
 * Wild animals can be breed to domesticated (vanilla) after 3 generations. Generation of child is calculated as generation = min(parent1, parent2) + 1, so do not breed childs with parents, as their generation stay same)
