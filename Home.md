@@ -9,10 +9,11 @@ This mod gives you feeling of man from stone age. No more magically created plan
 * Tanning rack - used for tanning raw hide. Right-click raw hide with flint knife multiple times, until leather is produced. Then right-click with empty hand to remove leather.
 * Stone chest - not big space, but still usefull
 * Tree stump - if you want planks, you must chop your logs first!
-* Aquaduct - allow you to transfer water near your crops. To activate watering around, right-click with empty hand (you should then see bubles if activated and has water). Activated aquaduct also apply randomly bonemeal effect on nearby crops and grass.
-* Drought grass bed - not so soft than wool bed, but still you can sleep there
+* Aqueduct - allow you to transfer water near your crops. To activate watering around, right-click with empty hand (you should then see bubles if activated and has water). Activated aquaduct also apply randomly bonemeal effect on nearby crops and grass.
+* Dried grass bed - not so soft than wool bed, but still you can sleep there
 * Feeder - if you want to grow your animals faster, you definitely need this.
 * Millstone - if you want mill your wheat to flour. Shift-right-click with empty hand to insert/remove items, right-click to activate mill (activate 4 times until item is milled)
+* Fishing net - used for catching fishes and other loots. Just place inside water and put inside grass or cobweb mesh.
 
 ## New items
 * Venison - drops from deers
@@ -37,8 +38,11 @@ This mod gives you feeling of man from stone age. No more magically created plan
 * Mammoth tusk - you can get a lot of bone meal from it
 * Saber-tooth teeth - used for crafting
 * Rhino tusk -
-* Backpack - Additional storage, each provide 15 slots.
-* Stone tablet - Contains all informations about this mod
+* Backpack - additional storage, each provide 15 slots.
+* Stone tablet - contains all informations about this mod
+* Dried grass - crafting item
+* Grass lead - crafting item, used for bone tools
+* Grass and Cobweb mesh - used inside fishing net
 
 ## New mobs
 * Deer - very fearful, but their antlers are your tools. Just catch them
