@@ -78,3 +78,4 @@ This mod gives you the feeling of being a man from the stone age. No more magica
 ## Integration
 - Just Enough Items (JEI)
 - The One Probe (TOP)
+- CraftTweaker
